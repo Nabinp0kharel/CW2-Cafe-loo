@@ -1,0 +1,28 @@
+/* Color and font variables for Cafe-Loo
+   Made by Sabdharth Rai */
+
+:root {
+  --bg: #f8f5f0;
+  --bg-light: #efeae2;
+  --white: #ffffff;
+  --dark: #26211d;
+
+  --text: #26211d;
+  --text-light: #5c534b;
+  --border: #ddd5ca;
+
+  --brown: #4a3525;
+  --brown-hover: #634834;
+  --accent: #9c6644;
+
+  --red: #b93838;
+  --red-bg: #fdf1f1;
+  --green: #2d6a4f;
+  --green-bg: #edf7f1;
+  --notice-bg: #f3ece2;
+
+  --font-main: 'Poppins', Arial, sans-serif;
+  --font-heading: 'Lora', Georgia, serif;
+
+  --radius: 8px;
+}

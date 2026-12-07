@@ -1,0 +1,5 @@
+reports/
+code_by_member/
+*.zip
+.DS_Store
+Thumbs.db

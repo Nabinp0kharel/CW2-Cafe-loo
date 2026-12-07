@@ -1,0 +1,95 @@
+/* Responsive styles for tablet and phone
+   Made by Sabdharth Rai */
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .two-col,
+  .menu-layout,
+  .booking-grid,
+  .tab-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .cards-3 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tray-box {
+    position: static;
+  }
+
+  .tab-details {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding-left: 0;
+    padding-top: 14px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .big-title {
+    font-size: 32px;
+  }
+
+  .menu-btn {
+    display: inline-block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .section-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cards-3,
+  .menu-grid,
+  .gallery,
+  .form-fields,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .radio-row,
+  .hero-info {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+}
+
+/* Turn off animations if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

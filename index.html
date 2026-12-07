@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cafe-Loo is a cozy local cafe in Clerkenwell, London serving fresh coffee, matcha, and morning pastries.">
+  <title>Cafe-Loo | Home</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Cafe-Loo</a>
+
+      <button type="button" id="nav-toggle" class="menu-btn" aria-controls="primary-nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="booking.html">Book a Table</a></li>
+        </ul>
+        <a class="tray-link" href="menu.html#tasting-tray" aria-label="View tasting tray">
+          Tray <span class="tray-badge" data-tray-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="small-label">14 Clerkenwell Yard, London</span>
+          <h1 class="big-title">Good coffee, fresh bakes, chill mornings.</h1>
+          <p>
+            Welcome to Cafe-Loo! We are a small neighborhood coffee shop serving freshly roasted
+            coffee, green matcha, and warm pastries baked right here every morning.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-dark" href="booking.html">Book a Table</a>
+            <a class="btn btn-outline" href="menu.html">See the Menu</a>
+          </div>
+
+          <div class="hero-info">
+            <div>
+              <strong>Opening Hours</strong>
+              <p>Mon-Fri: 7:30am - 5:30pm<br>Sat-Sun: 8:30am - 5:00pm</p>
+            </div>
+            <div>
+              <strong>Where to Find Us</strong>
+              <p>14 Clerkenwell Yard<br>London EC1R 5DN</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-img-box">
+          <img src="images/hero-cafe.jpg" alt="A warm cup of flat white coffee with latte art on a wooden counter">
+          <figcaption>Our House Flat White, made fresh from 7:30am every day.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="small-label">Customer Favorites</span>
+            <h2 class="section-title">Popular picks right now</h2>
+          </div>
+          <a class="simple-link" href="menu.html">View full menu &rarr;</a>
+        </div>
+
+        <div class="cards-3">
+          <article class="card">
+            <img src="images/pour-over.jpg" alt="Barista pouring hot water over a glass coffee filter" loading="lazy">
+            <div class="card-body">
+              <div class="card-top">
+                <h3>V60 Pour-Over</h3>
+                <span class="price">£4.50</span>
+              </div>
+              <p class="muted-text">
+                Light and smooth Ethiopian filter coffee made fresh when you order, with light fruity notes.
+              </p>
+              <span class="card-tag">Hand-poured · Vegan</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/matcha.jpg" alt="Iced matcha latte in a clear glass next to a matcha bowl" loading="lazy">
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Uji Matcha Latte</h3>
+                <span class="price">£4.40</span>
+              </div>
+              <p class="muted-text">
+                Real Japanese green tea whisked by hand. Try it hot or iced with creamy oat milk.
+              </p>
+              <span class="card-tag">Hot or Iced · Vegan</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/pastries.jpg" alt="Fresh butter croissants and a cardamom bun on a plate" loading="lazy">
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Morning Pastries</h3>
+                <span class="price">from £3.50</span>
+              </div>
+              <p class="muted-text">
+                Flaky butter croissants, sweet cardamom buns, and soft orange polenta cake baked fresh daily.
+              </p>
+              <span class="card-tag">Baked fresh at 7am</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-col">
+        <div class="two-col-text">
+          <span class="small-label">Our Space</span>
+          <h2 class="section-title">A relaxed place to hang out or study.</h2>
+          <p class="muted-text">
+            We designed Cafe-Loo to feel calm and welcoming. Lots of natural light, comfy wooden benches,
+            and chill background music instead of loud crowds.
+          </p>
+          <p class="muted-text">
+            Planning a group hangout, study meet-up, or small breakfast event? You can easily reserve a
+            table or send a catering request on our booking page.
+          </p>
+          <div>
+            <a class="simple-link" href="about.html">Read our story &rarr;</a>
+          </div>
+        </div>
+
+        <figure class="photo-frame">
+          <img src="images/cafe-interior.jpg" alt="Inside Cafe-Loo with wooden tables, benches, and bright windows" loading="lazy">
+          <figcaption>Bright window seats at our Clerkenwell cafe.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="small-label">Why People Like Us</span>
+            <h2 class="section-title">Three things we care about</h2>
+          </div>
+          <a class="simple-link" href="booking.html">Book a table &rarr;</a>
+        </div>
+
+        <div class="cards-3">
+          <article class="value-box">
+            <span>01</span>
+            <h3>Fresh Coffee Beans</h3>
+            <p class="muted-text">
+              We get our coffee roasted every week by local UK roasters so every cup tastes fresh and smooth.
+            </p>
+          </article>
+
+          <article class="value-box">
+            <span>02</span>
+            <h3>Baked Every Morning</h3>
+            <p class="muted-text">
+              Nothing is frozen here. Our croissants, buns, and cakes are baked in-house early each morning.
+            </p>
+          </article>
+
+          <article class="value-box">
+            <span>03</span>
+            <h3>Eco-Friendly Cups</h3>
+            <p class="muted-text">
+              We use real ceramic mugs for sitting in, eco takeaway cups, and give 30p off if you bring your own cup!
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Cafe-Loo</h3>
+          <p>A cozy local coffee shop and bakery at 14 Clerkenwell Yard, London.</p>
+        </div>
+
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu &amp; Tray</a></li>
+            <li><a href="about.html">About &amp; FAQ</a></li>
+            <li><a href="booking.html">Book a Table</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Hours</h3>
+          <ul>
+            <li>Mon - Fri: 7:30am - 5:30pm</li>
+            <li>Saturday: 8:30am - 5:00pm</li>
+            <li>Sunday: 8:30am - 4:30pm</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@cafe-loo.co.uk">hello@cafe-loo.co.uk</a></li>
+            <li><a href="tel:+442079460182">+44 (0)20 7946 0182</a></li>
+            <li>14 Clerkenwell Yard, EC1R 5DN</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> Cafe-Loo</span>
+        <span>Made by Nabin Pokhrel, Pawan Khatri, Sabdharth Rai &amp; Afroj Ansari</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="live-toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+d

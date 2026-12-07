@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the Cafe-Loo menu of coffee, matcha, tea, and pastries. Filter by diet or save items to your Tasting Tray.">
+  <title>Cafe-Loo | Menu</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Cafe-Loo</a>
+
+      <button type="button" id="nav-toggle" class="menu-btn" aria-controls="primary-nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="booking.html">Book a Table</a></li>
+        </ul>
+        <a class="tray-link" href="#tasting-tray" aria-label="Jump to tasting tray">
+          Tray <span class="tray-badge" data-tray-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="small-label">Food &amp; Drinks</span>
+        <h1 class="big-title">Our Menu</h1>
+        <p>Oat milk is free on all drinks! Save your favorites to your Tasting Tray and attach them when booking a table.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container menu-layout">
+        <div>
+          <div class="menu-filters">
+            <div class="filter-buttons" role="group" aria-label="Menu categories">
+              <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-btn" data-category="espresso" aria-pressed="false">Espresso</button>
+              <button type="button" class="filter-btn" data-category="filter" aria-pressed="false">Filter Coffee</button>
+              <button type="button" class="filter-btn" data-category="tea" aria-pressed="false">Tea &amp; Matcha</button>
+              <button type="button" class="filter-btn" data-category="bakery" aria-pressed="false">Bakery</button>
+            </div>
+
+            <div class="filter-row">
+              <div class="checkboxes" role="group" aria-label="Dietary options">
+                <label for="filter-vegan">
+                  <input type="checkbox" id="filter-vegan"> Vegan
+                </label>
+                <label for="filter-gf">
+                  <input type="checkbox" id="filter-gf"> Gluten-free
+                </label>
+                <label for="filter-cf">
+                  <input type="checkbox" id="filter-cf"> Caffeine-free
+                </label>
+              </div>
+
+              <div>
+                <label class="sr-only" for="menu-search">Search menu</label>
+                <input type="search" id="menu-search" class="search-input" placeholder="Search drinks or food...">
+              </div>
+            </div>
+          </div>
+
+          <p id="menu-results-meta" class="results-text" aria-live="polite">Loading menu...</p>
+
+          <div id="menu-grid" class="menu-grid"></div>
+        </div>
+
+        <aside id="tasting-tray" class="tray-box" aria-labelledby="tray-heading">
+          <div class="tray-top">
+            <h2 id="tray-heading">Tasting Tray</h2>
+            <span id="tray-count-label" class="muted-text">0 items</span>
+          </div>
+
+          <p id="tray-empty" class="muted-text">
+            Your tray is empty right now. Click "Add to tray" on any item to save it here!
+          </p>
+
+          <ul id="tray-list" class="tray-items" aria-live="polite"></ul>
+
+          <div id="tray-summary" hidden>
+            <div class="tray-total">
+              <span>Total</span>
+              <span id="tray-total-amount">£0.00</span>
+            </div>
+            <div class="tray-buttons">
+              <a class="btn btn-dark" href="booking.html">Use with Booking</a>
+              <button type="button" id="clear-tray-btn" class="btn btn-light">Clear Tray</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Cafe-Loo</h3>
+          <p>A cozy local coffee shop and bakery at 14 Clerkenwell Yard, London.</p>
+        </div>
+
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu &amp; Tray</a></li>
+            <li><a href="about.html">About &amp; FAQ</a></li>
+            <li><a href="booking.html">Book a Table</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Hours</h3>
+          <ul>
+            <li>Mon - Fri: 7:30am - 5:30pm</li>
+            <li>Saturday: 8:30am - 5:00pm</li>
+            <li>Sunday: 8:30am - 4:30pm</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@cafe-loo.co.uk">hello@cafe-loo.co.uk</a></li>
+            <li><a href="tel:+442079460182">+44 (0)20 7946 0182</a></li>
+            <li>14 Clerkenwell Yard, EC1R 5DN</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> Cafe-Loo</span>
+        <span>Made by Nabin Pokhrel, Pawan Khatri, Sabdharth Rai &amp; Afroj Ansari</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="live-toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

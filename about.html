@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read about Cafe-Loo, our coffee beans, our space, and answers to common questions.">
+  <title>Cafe-Loo | About</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Cafe-Loo</a>
+
+      <button type="button" id="nav-toggle" class="menu-btn" aria-controls="primary-nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="booking.html">Book a Table</a></li>
+        </ul>
+        <a class="tray-link" href="menu.html#tasting-tray" aria-label="View tasting tray">
+          Tray <span class="tray-badge" data-tray-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="small-label">Our Story</span>
+        <h1 class="big-title">About Cafe-Loo</h1>
+        <p>Opened in 2022 in Clerkenwell. A friendly spot for great coffee, warm pastries, and good company.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="gallery">
+          <figure>
+            <img src="images/cafe-interior.jpg" alt="Inside Cafe-Loo with wooden tables and bright sunlit windows">
+            <figcaption>Our main seating area with 24 seats and window benches.</figcaption>
+          </figure>
+
+          <div class="gallery-side">
+            <figure>
+              <img src="images/pour-over.jpg" alt="Barista pouring water into a V60 coffee dripper" loading="lazy">
+              <figcaption>Fresh pour-over coffee made to order.</figcaption>
+            </figure>
+
+            <figure>
+              <img src="images/pastries.jpg" alt="Freshly baked croissants and cardamom bun on a plate" loading="lazy">
+              <figcaption>Pastries come out of the oven right before 7:30am.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <h2 class="section-title">How we started</h2>
+          </div>
+          <div class="two-col-text">
+            <p class="muted-text">
+              We started Cafe-Loo because most coffee shops in central London felt way too loud or rushed.
+              We wanted a spot that feels like a cozy living room where anyone can grab a good drink and relax.
+            </p>
+            <p class="muted-text">
+              We keep our menu short so we can focus on quality. Every month we try out new filter coffee beans
+              alongside our regular espresso blend and Japanese matcha.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <span class="small-label">This Month's Drinks</span>
+        <h2 class="section-title" style="margin-bottom: 20px;">What beans &amp; tea we're using</h2>
+
+        <div class="tab-buttons" role="tablist" aria-label="Coffee and tea origins">
+          <button type="button" id="tab-colombia" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-colombia" tabindex="0">
+            Colombia (House Espresso)
+          </button>
+          <button type="button" id="tab-ethiopia" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-ethiopia" tabindex="-1">
+            Ethiopia (Filter)
+          </button>
+          <button type="button" id="tab-uji" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-uji" tabindex="-1">
+            Uji, Japan (Matcha)
+          </button>
+        </div>
+
+        <div id="panel-colombia" class="tab-panel" role="tabpanel" aria-labelledby="tab-colombia">
+          <div>
+            <h3 style="margin-bottom: 10px;">Huila, Colombia — House Blend</h3>
+            <p class="muted-text">
+              This is our everyday espresso coffee. It tastes sweet and smooth whether you drink it black
+              or with steamed regular milk or oat milk.
+            </p>
+          </div>
+          <div class="tab-details">
+            <div>
+              <strong>Flavor Notes</strong>
+              Milk chocolate, caramel, roasted nuts
+            </div>
+            <div>
+              <strong>Roast Level</strong>
+              Medium roast
+            </div>
+            <div>
+              <strong>Best For</strong>
+              Flat whites, cortados, and lattes
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-ethiopia" class="tab-panel" role="tabpanel" aria-labelledby="tab-ethiopia" hidden>
+          <div>
+            <h3 style="margin-bottom: 10px;">Yirgacheffe, Ethiopia — Filter</h3>
+            <p class="muted-text">
+              A light roast we use for our hand-poured V60 filter coffee. It's bright, refreshing,
+              and smells a bit like tea and fruit.
+            </p>
+          </div>
+          <div class="tab-details">
+            <div>
+              <strong>Flavor Notes</strong>
+              Peach, citrus, black tea
+            </div>
+            <div>
+              <strong>Roast Level</strong>
+              Light roast
+            </div>
+            <div>
+              <strong>Best For</strong>
+              Black pour-over filter coffee
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-uji" class="tab-panel" role="tabpanel" aria-labelledby="tab-uji" hidden>
+          <div>
+            <h3 style="margin-bottom: 10px;">Uji, Kyoto — Ceremonial Matcha</h3>
+            <p class="muted-text">
+              First-harvest green tea leaves ground into fine powder in Uji, Japan. It tastes creamy
+              and slightly sweet without being bitter.
+            </p>
+          </div>
+          <div class="tab-details">
+            <div>
+              <strong>Flavor Notes</strong>
+              Creamy, mild nutty, fresh green tea
+            </div>
+            <div>
+              <strong>Grade</strong>
+              Ceremonial grade
+            </div>
+            <div>
+              <strong>Best For</strong>
+              Hot or iced oat matcha lattes
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container-small">
+        <span class="small-label">FAQ</span>
+        <h2 class="section-title">Common questions</h2>
+
+        <div id="faq-accordion" class="faq-list">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
+                <span>Do I have to book a table before coming?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-1" class="faq-answer" role="region" aria-labelledby="faq-btn-1">
+              Nope! Walk-ins are always welcome and we keep half our tables open every day. Booking is mainly useful for groups of 4 or more or busy weekend mornings.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                <span>Can I bring my laptop to study or work?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-2" class="faq-answer" role="region" aria-labelledby="faq-btn-2">
+              Yes, on weekdays! Our window bench has plug sockets and free Wi-Fi. On weekends we keep tables laptop-free so people can chat and hang out.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                <span>Do you have vegan or allergy-friendly options?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-3" class="faq-answer" role="region" aria-labelledby="faq-btn-3">
+              Yes! Oat and soy milk are free, and we bake vegan banana loaf and gluten-free orange cake daily. Just let us know if you have a serious allergy since our kitchen handles nuts and gluten.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                <span>Can I order pastry boxes for an event or party?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="faq-4" class="faq-answer" role="region" aria-labelledby="faq-btn-4">
+              For sure! Pick "Catering / Group Event" on our <a class="simple-link" href="booking.html">Booking page</a> at least 2 days ahead and we'll get fresh coffee flasks and pastry boxes ready.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Cafe-Loo</h3>
+          <p>A cozy local coffee shop and bakery at 14 Clerkenwell Yard, London.</p>
+        </div>
+
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu &amp; Tray</a></li>
+            <li><a href="about.html">About &amp; FAQ</a></li>
+            <li><a href="booking.html">Book a Table</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Hours</h3>
+          <ul>
+            <li>Mon - Fri: 7:30am - 5:30pm</li>
+            <li>Saturday: 8:30am - 5:00pm</li>
+            <li>Sunday: 8:30am - 4:30pm</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@cafe-loo.co.uk">hello@cafe-loo.co.uk</a></li>
+            <li><a href="tel:+442079460182">+44 (0)20 7946 0182</a></li>
+            <li>14 Clerkenwell Yard, EC1R 5DN</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> Cafe-Loo</span>
+        <span>Made by Nabin Pokhrel, Pawan Khatri, Sabdharth Rai &amp; Afroj Ansari</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="live-toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>

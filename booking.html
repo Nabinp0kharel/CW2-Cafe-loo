@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a table or ask about catering at Cafe-Loo. Includes form validation, auto-saved drafts, and booking history.">
+  <title>Cafe-Loo | Book a Table</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Cafe-Loo</a>
+
+      <button type="button" id="nav-toggle" class="menu-btn" aria-controls="primary-nav" aria-expanded="false">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="booking.html" aria-current="page">Book a Table</a></li>
+        </ul>
+        <a class="tray-link" href="menu.html#tasting-tray" aria-label="View tasting tray">
+          Tray <span class="tray-badge" data-tray-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="small-label">Reservations</span>
+        <h1 class="big-title">Book a Table</h1>
+        <p>Reserve a table for 1-12 people or send a catering request. Your unfinished form is auto-saved in this tab.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-grid">
+        <div class="form-box">
+          <div id="draft-banner" class="alert alert-notice" role="status" hidden>
+            <span>We brought back your unfinished draft from this session!</span>
+            <button type="button" id="clear-draft-btn" class="btn btn-light">Clear draft</button>
+          </div>
+
+          <div id="form-error-summary" class="alert alert-error" role="alert" hidden></div>
+          <div id="form-success-banner" class="alert alert-success" role="status" aria-live="polite" tabindex="-1" hidden></div>
+
+          <form id="booking-form" novalidate>
+            <div class="form-fields">
+              <fieldset class="field field-full">
+                <legend>What are you booking? <span class="req">*</span></legend>
+                <div class="radio-row">
+                  <label class="radio-box">
+                    <input type="radio" name="inquiryType" value="table" checked>
+                    <span>Table Reservation</span>
+                  </label>
+                  <label class="radio-box">
+                    <input type="radio" name="inquiryType" value="catering">
+                    <span>Catering / Group Event</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="field">
+                <label for="full-name">Your Name <span class="req">*</span></label>
+                <input type="text" id="full-name" name="fullName" placeholder="e.g. Alex Smith" required aria-describedby="full-name-error">
+                <span id="full-name-error" class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="alex@email.com" required aria-describedby="email-error">
+                <span id="email-error" class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="07700 900123" required aria-describedby="phone-error">
+                <span id="phone-error" class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="party-size"><span id="guests-label-text">Number of Guests</span> <span class="req">*</span></label>
+                <input type="number" id="party-size" name="partySize" min="1" max="12" placeholder="e.g. 2" required aria-describedby="guests-hint party-size-error">
+                <span id="guests-hint" class="hint">1 to 12 people for a table.</span>
+                <span id="party-size-error" class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="visit-date">Date <span class="req">*</span></label>
+                <input type="date" id="visit-date" name="visitDate" required aria-describedby="visit-date-error">
+                <span id="visit-date-error" class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="visit-time">Time <span class="req">*</span></label>
+                <select id="visit-time" name="visitTime" required aria-describedby="visit-time-error">
+                  <option value="">Pick a time</option>
+                  <option value="08:30">8:30am (Early Morning)</option>
+                  <option value="09:30">9:30am (Morning)</option>
+                  <option value="11:00">11:00am (Late Morning)</option>
+                  <option value="12:30">12:30pm (Lunch)</option>
+                  <option value="14:00">2:00pm (Afternoon)</option>
+                  <option value="15:30">3:30pm (Late Afternoon)</option>
+                </select>
+                <span id="visit-time-error" class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div id="table-only-seating" class="field field-full">
+                <label for="seating">Where would you like to sit?</label>
+                <select id="seating" name="seating">
+                  <option value="No preference">No preference</option>
+                  <option value="Window bench">Window bench</option>
+                  <option value="Quiet corner">Quiet corner table</option>
+                  <option value="Outside patio">Outside patio</option>
+                </select>
+              </div>
+
+              <div id="catering-only-org" class="field field-full" hidden>
+                <label for="organisation">Event or Group Name <span class="req">*</span></label>
+                <input type="text" id="organisation" name="organisation" placeholder="e.g. Uni Study Meetup" aria-describedby="organisation-error">
+                <span id="organisation-error" class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div id="attached-tray-box" class="field field-full" hidden>
+                <div class="tray-attach-box">
+                  <label class="check-row" for="include-tray-checkbox">
+                    <input type="checkbox" id="include-tray-checkbox" checked>
+                    <span><strong>Attach my saved Tasting Tray items</strong></span>
+                  </label>
+                  <div id="attached-tray-list" class="hint" style="margin-top: 6px;"></div>
+                </div>
+              </div>
+
+              <div class="field field-full">
+                <div class="notes-top">
+                  <label for="notes">Extra Notes or Allergies</label>
+                  <span id="notes-counter" class="hint">0 / 300</span>
+                </div>
+                <textarea id="notes" name="notes" maxlength="340" placeholder="Any allergies, birthday notes, or special requests..." aria-describedby="notes-error"></textarea>
+                <span id="notes-error" class="error-msg" aria-live="polite"></span>
+              </div>
+
+              <div class="field field-full">
+                <label class="check-row" for="consent">
+                  <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+                  <span>I'm okay with Cafe-Loo using my contact info to confirm this booking.</span>
+                </label>
+                <span id="consent-error" class="error-msg" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-bottom">
+              <span class="hint">* Required fields</span>
+              <button type="submit" class="btn btn-dark">Submit Booking</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="side-column">
+          <div class="side-box">
+            <h2 style="margin-bottom: 8px;">Visit Us</h2>
+            <p class="muted-text" style="margin-bottom: 14px;">
+              14 Clerkenwell Yard, London EC1R 5DN<br>
+              4 minute walk from Farringdon Station.
+            </p>
+            <div>
+              <div class="hours-row"><span>Mon - Fri</span><span>7:30am - 5:30pm</span></div>
+              <div class="hours-row"><span>Saturday</span><span>8:30am - 5:00pm</span></div>
+              <div class="hours-row"><span>Sunday</span><span>8:30am - 4:30pm</span></div>
+            </div>
+          </div>
+
+          <div class="side-box">
+            <h2 style="margin-bottom: 8px;">Your Recent Bookings</h2>
+            <p id="booking-history-empty" class="muted-text">
+              No bookings yet. When you submit the form, your booking will be saved here using localStorage.
+            </p>
+            <ul id="booking-history-list" class="history-list" aria-live="polite"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Cafe-Loo</h3>
+          <p>A cozy local coffee shop and bakery at 14 Clerkenwell Yard, London.</p>
+        </div>
+
+        <div>
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu &amp; Tray</a></li>
+            <li><a href="about.html">About &amp; FAQ</a></li>
+            <li><a href="booking.html">Book a Table</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Hours</h3>
+          <ul>
+            <li>Mon - Fri: 7:30am - 5:30pm</li>
+            <li>Saturday: 8:30am - 5:00pm</li>
+            <li>Sunday: 8:30am - 4:30pm</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@cafe-loo.co.uk">hello@cafe-loo.co.uk</a></li>
+            <li><a href="tel:+442079460182">+44 (0)20 7946 0182</a></li>
+            <li>14 Clerkenwell Yard, EC1R 5DN</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> Cafe-Loo</span>
+        <span>Made by Nabin Pokhrel, Pawan Khatri, Sabdharth Rai &amp; Afroj Ansari</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="live-toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/vendor/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
