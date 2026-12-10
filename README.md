@@ -65,3 +65,22 @@ A multi-page website made for **Cafe-Loo**, a cozy local coffee shop and bakery 
 ## How to Run
 
 Just open `index.html` in any browser (Chrome, Edge, Firefox, or Safari), or use VS Code Live Server. Everything (including jQuery and images) is already in the folder so it works offline too.
+
+## Testing
+
+I (Afroj) did the testing for the site once all the pages were put together. I opened each page in Chrome and Edge and went through everything a normal visitor would click on.
+
+| What I tested | How I checked it | Result |
+| :--- | :--- | :--- |
+| Links | Started from the home page and clicked every link in the navbar, footer and buttons | All worked |
+| Images | Looked through every page for broken images and checked each one has alt text | All loaded |
+| jQuery | Opened the console (F12) on each page to look for errors | No errors |
+| Mobile menu | Switched to phone view (Ctrl + Shift + M) and tried the Menu button | Opens and closes fine |
+| Tasting Tray | Added a couple of items, refreshed, then moved to another page | Items stayed saved |
+| Booking form | Submitted it empty, then tried a wrong email | Error messages showed up |
+
+One thing I noticed: the weekend opening hours don't match. The home page says Sat–Sun closes at 5:00pm, but the footer says Sunday closes at 4:30pm. We need to pick one and fix both.
+
+## If the site doesn't open
+
+When I first tried opening the project, I got a "not found" page. It turned out I was opening `index.html` from inside the ZIP file. If this happens to you, extract the ZIP first and open `index.html` from the extracted folder. You can also open it from PowerShell by going into the project folder and typing `start index.html`.
