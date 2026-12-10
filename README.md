@@ -84,3 +84,11 @@ One thing I noticed: the weekend opening hours don't match. The home page says S
 ## If the site doesn't open
 
 When I first tried opening the project, I got a "not found" page. It turned out I was opening `index.html` from inside the ZIP file. If this happens to you, extract the ZIP first and open `index.html` from the extracted folder. You can also open it from PowerShell by going into the project folder and typing `start index.html`.
+
+## jQuery Setup
+
+As part of my role, I was responsible for setting up the jQuery library for the project. We used the official minified build of jQuery version 3.7.1, which is stored locally in the `js/vendor/` folder rather than being loaded from a Content Delivery Network (CDN). This approach was chosen so that the website remains fully functional without an internet connection, and so that the version of the library cannot change unexpectedly.
+
+On each page, the jQuery file is loaded before our own JavaScript files, as our scripts depend on jQuery being available first. To confirm that the library was working correctly, I checked the browser developer console (F12) on every page during testing and found no errors.
+
+jQuery is open-source software released under the MIT licence, which permits its use in this project.
